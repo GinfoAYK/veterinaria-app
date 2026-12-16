@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="cl.vet.controller.FormController" spacing="8" prefWidth="300">
+ <padding><Insets top="12" right="12" bottom="12" left="12"/></padding>
+ <TextField fx:id="txtNombre" promptText="Nombre"/><TextField fx:id="txtEdad" promptText="Edad"/>
+ <ComboBox fx:id="cbTipo" promptText="Tipo"/><ComboBox fx:id="cbDueno" promptText="Dueño"/>
+ <Label fx:id="lblError" wrapText="true"/><Button text="Guardar" onAction="#guardar"/>
+</VBox>

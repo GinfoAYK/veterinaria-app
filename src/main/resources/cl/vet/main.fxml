@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="cl.vet.controller.MainController" spacing="8" prefWidth="650" prefHeight="420">
+ <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+ <TextField fx:id="txtBuscar" promptText="Buscar por nombre, tipo o dueño"/>
+ <TableView fx:id="tabla" VBox.vgrow="ALWAYS"><columns>
+  <TableColumn fx:id="colNombre" text="Nombre" prefWidth="140"/><TableColumn fx:id="colTipo" text="Tipo" prefWidth="100"/>
+  <TableColumn fx:id="colEdad" text="Edad" prefWidth="70"/><TableColumn fx:id="colDueno" text="Dueño" prefWidth="180"/>
+  <TableColumn fx:id="colCosto" text="Consulta" prefWidth="110"/>
+ </columns></TableView>
+ <HBox spacing="8"><Button text="Nuevo" onAction="#nuevo"/><Button text="Editar" onAction="#editar"/><Button text="Eliminar" onAction="#eliminar"/></HBox>
+</VBox>
